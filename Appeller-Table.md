@@ -1,4 +1,4 @@
 # Variable pour appeller "TableHelper"
-```CS
+```LUA
 local TableHelper = require("Table.lua")
 ```
